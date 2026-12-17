@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   scheduler:
-    runs-on: ubuntu-slim
+    runs-on: ubuntu-latest
     steps:
       - name: Build Scheduler
         if: github.ref == 'refs/heads/nightly'
